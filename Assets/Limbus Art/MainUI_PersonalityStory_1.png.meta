@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: 5143a87caf793d4468f4000d3c2b78d7
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1840
+        width: 176
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43fcae5912709ca498733f44352d8a90
+      internalID: 997213563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_1
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1840
+        width: 176
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06c07eb6807d89c498e8016f3b57cc75
+      internalID: 1339676030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_2
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1940
+        width: 318
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c825648729826e84fbfc9fc0b5641a53
+      internalID: -2062217682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_3
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 1984
+        width: 313
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e766592990d25047968152e2579edf3
+      internalID: 516243714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_4
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1882
+        width: 170
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc1a8a1db002984884d254f923e7cdd
+      internalID: 1208223651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_5
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 1617
+        width: 347
+        height: 428
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8212eb3f13d4f0a4da2a29219132fde7
+      internalID: -416356047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_6
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1806
+        width: 344
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e7e8ce4b04154c4c9f95232dc59a9e3
+      internalID: -904444006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_7
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 1885
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe4aa6f44832b0844942374bec09c668
+      internalID: -1852340371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_8
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 1798
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d7182da93950146b05ddc64909fd0e
+      internalID: 971779979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_9
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 1827
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e17cdaf7879330345a30139bf86cf7c6
+      internalID: 981278568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_10
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1602
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af2862895e26534488251053ee38938a
+      internalID: -1868903575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_11
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1674
+        width: 425
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21072927cbdacdc44981d074d6beb552
+      internalID: -1649310929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_12
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 1576
+        width: 457
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a8fc055b67dd614aa30543e49bb6b1f
+      internalID: -1957706571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_13
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1544
+        width: 366
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ead621f5652bac478610b2aabc4d6ed
+      internalID: 172153975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_14
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 1062
+        width: 407
+        height: 511
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f52d0526154cc146b5cd33e4cec1104
+      internalID: 1038969927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_15
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1530
+        width: 508
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02ad2f3016c62b64cb217b6e6a439c3a
+      internalID: 1713296667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_16
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1163
+        width: 315
+        height: 369
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa6c4a213d63a9b4d8a545e9f7e2e605
+      internalID: -1937644913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_17
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 1163
+        width: 314
+        height: 369
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1ac3d49ce229c741b0f956e564e46b5
+      internalID: -510087730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 507
+        width: 672
+        height: 1007
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b785d2099d6394d4bb8bb31499d46753
+      internalID: -474376056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_19
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 640
+        width: 348
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd723ddaccb2829408579267fb4525e2
+      internalID: -1677677857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_20
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 639
+        width: 341
+        height: 444
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400896e89992a054c995b5e6c21b69f6
+      internalID: -1912227459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_21
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 790
+        width: 274
+        height: 363
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaf76a97fc482e04d88b3e7604af3f85
+      internalID: 1690660340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_22
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 999
+        width: 62
+        height: 484
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d52c48dc4383fec41a5653a111d8c21c
+      internalID: 1805745401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_23
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 584
+        width: 497
+        height: 462
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83e39c3d002322d49a3927c3368e5a47
+      internalID: 1086128382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 375
+        width: 894
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f152d29b2d485f74a95c4dbae2d09531
+      internalID: -2113011899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_25
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 107
+        width: 383
+        height: 507
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e25960dc9950024c9b3c208e3d3e388
+      internalID: 363796166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_26
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 100
+        width: 507
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f18b8e879bc2884f9d0946a0c090f2d
+      internalID: 145303682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_27
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 110
+        width: 245
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cac85c10588e9b4a940a14d9399e891
+      internalID: -867634559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_28
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 115
+        width: 243
+        height: 243
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba1ec623047534348b70b079262b2358
+      internalID: -1323367363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_29
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 73
+        width: 280
+        height: 280
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8684e53d1c55c1447a369adbbe0890ea
+      internalID: -8713151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainUI_PersonalityStory_1_30
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 75
+        width: 278
+        height: 278
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 209a6f87f5f57bc4d84c5dbde7110b09
+      internalID: 2126979682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3140c1fceeabc694484c62933040ccc2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      MainUI_PersonalityStory_1_0: 997213563
+      MainUI_PersonalityStory_1_1: 1339676030
+      MainUI_PersonalityStory_1_10: -1868903575
+      MainUI_PersonalityStory_1_11: -1649310929
+      MainUI_PersonalityStory_1_12: -1957706571
+      MainUI_PersonalityStory_1_13: 172153975
+      MainUI_PersonalityStory_1_14: 1038969927
+      MainUI_PersonalityStory_1_15: 1713296667
+      MainUI_PersonalityStory_1_16: -1937644913
+      MainUI_PersonalityStory_1_17: -510087730
+      MainUI_PersonalityStory_1_18: -474376056
+      MainUI_PersonalityStory_1_19: -1677677857
+      MainUI_PersonalityStory_1_2: -2062217682
+      MainUI_PersonalityStory_1_20: -1912227459
+      MainUI_PersonalityStory_1_21: 1690660340
+      MainUI_PersonalityStory_1_22: 1805745401
+      MainUI_PersonalityStory_1_23: 1086128382
+      MainUI_PersonalityStory_1_24: -2113011899
+      MainUI_PersonalityStory_1_25: 363796166
+      MainUI_PersonalityStory_1_26: 145303682
+      MainUI_PersonalityStory_1_27: -867634559
+      MainUI_PersonalityStory_1_28: -1323367363
+      MainUI_PersonalityStory_1_29: -8713151
+      MainUI_PersonalityStory_1_3: 516243714
+      MainUI_PersonalityStory_1_30: 2126979682
+      MainUI_PersonalityStory_1_4: 1208223651
+      MainUI_PersonalityStory_1_5: -416356047
+      MainUI_PersonalityStory_1_6: -904444006
+      MainUI_PersonalityStory_1_7: -1852340371
+      MainUI_PersonalityStory_1_8: 971779979
+      MainUI_PersonalityStory_1_9: 981278568
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
